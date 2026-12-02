@@ -1446,10 +1446,10 @@
   },
   {
     "date": "2026-12-02",
-    "alis": 5794.49,
-    "satis": 5990.19,
-    "isbank_alis": 5794.49,
-    "isbank_satis": 5990.19,
+    "alis": 5808.25,
+    "satis": 6004.23,
+    "isbank_alis": 5808.25,
+    "isbank_satis": 6004.23,
     "tcmb_alis": null,
     "tcmb_satis": null,
     "kaynak": "İşBankası (anlikaltinfiyatlari (direkt HTTP), TCMB yok)"
