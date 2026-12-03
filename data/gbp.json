@@ -2438,14 +2438,14 @@
   },
   {
     "date": "2026-12-03",
-    "alis": 65.1434,
-    "satis": 66.7431,
-    "isbank_alis": 65.1434,
-    "isbank_satis": 66.7431,
-    "tcmb_alis": 65.9837,
-    "tcmb_satis": 66.3277,
-    "fark_satis": 0.4154,
-    "fark_alis": -0.8403,
+    "alis": 65.1609,
+    "satis": 66.7452,
+    "isbank_alis": 65.1609,
+    "isbank_satis": 66.7452,
+    "tcmb_alis": 65.7879,
+    "tcmb_satis": 66.1309,
+    "fark_satis": 0.6143,
+    "fark_alis": -0.627,
     "kaynak": "İşBankası+TCMB (ASP fiyat tablosu)"
   }
 ]
