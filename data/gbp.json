@@ -2507,5 +2507,18 @@
     "fark_satis": 1.6493,
     "fark_alis": -1.5921,
     "kaynak": "İşBankası+TCMB (ASP fiyat tablosu)"
+  },
+  {
+    "date": "2026-12-12",
+    "alis": 64.369,
+    "satis": 67.9543,
+    "isbank_alis": 64.369,
+    "isbank_satis": 67.9543,
+    "tcmb_alis": 65.9611,
+    "tcmb_satis": 66.305,
+    "fark_satis": 1.6493,
+    "fark_alis": -1.5921,
+    "kaynak": "İşBankası+TCMB (ASP fiyat tablosu)",
+    "uyari": "önceki kayıtla aynı (2026-12-11)"
   }
 ]
