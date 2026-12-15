@@ -1514,5 +1514,15 @@
     "tcmb_satis": null,
     "kaynak": "İşBankası (Selenium/doviz.com (genel piyasa, İşBankası'na özel değil), TCMB yok)",
     "uyari": "önceki kayıtla aynı (2026-12-11)"
+  },
+  {
+    "date": "2026-12-15",
+    "alis": 5729.68,
+    "satis": 5885.45,
+    "isbank_alis": 5729.68,
+    "isbank_satis": 5885.45,
+    "tcmb_alis": null,
+    "tcmb_satis": null,
+    "kaynak": "İşBankası (Selenium/bigpara (genel piyasa, İşBankası'na özel değil), TCMB yok)"
   }
 ]
