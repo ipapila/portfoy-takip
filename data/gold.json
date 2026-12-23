@@ -1577,12 +1577,12 @@
   },
   {
     "date": "2026-12-23",
-    "alis": 5801.01,
-    "satis": 5997.3,
-    "isbank_alis": 5801.01,
-    "isbank_satis": 5997.3,
+    "alis": 5592.81,
+    "satis": 5794.93,
+    "isbank_alis": 5592.81,
+    "isbank_satis": 5794.93,
     "tcmb_alis": null,
     "tcmb_satis": null,
-    "kaynak": "İşBankası (anlikaltinfiyatlari (direkt HTTP), TCMB yok)"
+    "kaynak": "İşBankası (Selenium/bigpara (genel piyasa, İşBankası'na özel değil), TCMB yok)"
   }
 ]
