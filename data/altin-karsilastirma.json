@@ -1498,5 +1498,20 @@
     "merkez_alis": null,
     "merkez_satis": null,
     "merkez_kaynak": null
+  },
+  {
+    "date": "2026-12-28",
+    "serbest_alis": 5961.66,
+    "serbest_satis": 5962.59,
+    "serbest_kaynak": "Serbest Piyasa (genel gram altın) (direkt HTTP)",
+    "garanti_alis": null,
+    "garanti_satis": null,
+    "garanti_kaynak": null,
+    "yapikredi_alis": null,
+    "yapikredi_satis": null,
+    "yapikredi_kaynak": null,
+    "merkez_alis": null,
+    "merkez_satis": null,
+    "merkez_kaynak": null
   }
 ]
