@@ -1637,10 +1637,10 @@
   },
   {
     "date": "2026-12-31",
-    "alis": 5965.07,
-    "satis": 5966.14,
-    "isbank_alis": 5965.07,
-    "isbank_satis": 5966.14,
+    "alis": 5957.58,
+    "satis": 5958.36,
+    "isbank_alis": 5957.58,
+    "isbank_satis": 5958.36,
     "tcmb_alis": null,
     "tcmb_satis": null,
     "kaynak": "İşBankası (Selenium/doviz.com (genel piyasa, İşBankası'na özel değil), TCMB yok)"
